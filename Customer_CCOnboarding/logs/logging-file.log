@@ -1,0 +1,1178 @@
+2026-05-16T14:51:55.811+08:00  INFO 37212 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 37212 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding)
+2026-05-16T14:51:55.820+08:00  INFO 37212 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T14:51:57.089+08:00  INFO 37212 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T14:51:57.257+08:00  INFO 37212 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 126 ms. Found 1 JPA repository interface.
+2026-05-16T14:51:58.252+08:00  INFO 37212 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-16T14:51:58.271+08:00  INFO 37212 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T14:51:58.271+08:00  INFO 37212 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T14:51:58.355+08:00  INFO 37212 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T14:51:58.357+08:00  INFO 37212 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2401 ms
+2026-05-16T14:51:58.858+08:00  INFO 37212 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T14:51:59.039+08:00  INFO 37212 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T14:51:59.138+08:00  INFO 37212 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T14:51:59.787+08:00  INFO 37212 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T14:51:59.860+08:00  INFO 37212 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T14:52:00.736+08:00  INFO 37212 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 5d83ff87-bedb-4fac-91ba-83a15b23f9f7
+2026-05-16T14:52:00.738+08:00  INFO 37212 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T14:52:00.960+08:00  INFO 37212 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T14:52:02.219+08:00  INFO 37212 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T14:52:03.328+08:00  INFO 37212 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T14:52:03.875+08:00  WARN 37212 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T14:52:04.056+08:00 DEBUG 37212 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 4 mappings in 'requestMappingHandlerMapping'
+2026-05-16T14:52:04.257+08:00 DEBUG 37212 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T14:52:04.315+08:00 DEBUG 37212 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T14:52:04.413+08:00 DEBUG 37212 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T14:52:04.662+08:00  INFO 37212 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-16T14:52:04.678+08:00  INFO 37212 --- [main] org.example.Main                         : Started Main in 10.158 seconds (process running for 10.874)
+2026-05-16T14:52:14.211+08:00  INFO 37212 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T14:52:14.211+08:00  INFO 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T14:52:14.212+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T14:52:14.212+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T14:52:14.212+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T14:52:14.214+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@16732340
+2026-05-16T14:52:14.214+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@7d7c05fa
+2026-05-16T14:52:14.215+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T14:52:14.215+08:00  INFO 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-16T14:52:14.234+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T14:52:14.259+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T14:52:14.406+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@3af26056]
+2026-05-16T14:52:14.523+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T14:52:14.627+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T14:52:14.671+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T14:52:14.672+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@7c644df9]
+2026-05-16T14:52:14.692+08:00 DEBUG 37212 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T15:04:50.118+08:00  INFO 37212 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T15:04:50.157+08:00  INFO 37212 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T15:04:50.160+08:00  INFO 37212 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T15:04:50.163+08:00  INFO 37212 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T15:04:50.165+08:00  INFO 37212 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T15:05:25.391+08:00  INFO 3556 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 3556 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding)
+2026-05-16T15:05:25.397+08:00  INFO 3556 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T15:05:27.081+08:00  INFO 3556 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T15:05:27.221+08:00  INFO 3556 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 117 ms. Found 1 JPA repository interface.
+2026-05-16T15:05:28.246+08:00  INFO 3556 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-16T15:05:28.265+08:00  INFO 3556 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T15:05:28.267+08:00  INFO 3556 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T15:05:28.367+08:00  INFO 3556 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T15:05:28.367+08:00  INFO 3556 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2799 ms
+2026-05-16T15:05:28.819+08:00  INFO 3556 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T15:05:28.956+08:00  INFO 3556 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T15:05:29.044+08:00  INFO 3556 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T15:05:29.689+08:00  INFO 3556 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T15:05:29.758+08:00  INFO 3556 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T15:05:30.536+08:00  INFO 3556 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 5c03a577-e9cd-47f1-af61-da08267aae6e
+2026-05-16T15:05:30.540+08:00  INFO 3556 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T15:05:30.731+08:00  INFO 3556 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T15:05:32.344+08:00  INFO 3556 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T15:05:33.227+08:00  INFO 3556 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T15:05:33.822+08:00  WARN 3556 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T15:05:34.032+08:00 DEBUG 3556 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 4 mappings in 'requestMappingHandlerMapping'
+2026-05-16T15:05:34.230+08:00 DEBUG 3556 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T15:05:34.307+08:00 DEBUG 3556 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T15:05:34.434+08:00 DEBUG 3556 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T15:05:34.680+08:00  INFO 3556 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-16T15:05:34.695+08:00  INFO 3556 --- [main] org.example.Main                         : Started Main in 10.653 seconds (process running for 11.485)
+2026-05-16T15:06:09.327+08:00  INFO 3556 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T15:06:09.327+08:00  INFO 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T15:06:09.327+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T15:06:09.327+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T15:06:09.328+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T15:06:09.330+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@125a8ab6
+2026-05-16T15:06:09.331+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@4abfa2ff
+2026-05-16T15:06:09.331+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T15:06:09.331+08:00  INFO 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-05-16T15:06:09.377+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T15:06:09.401+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T15:06:09.545+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@25288d14]
+2026-05-16T15:06:09.663+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T15:06:09.802+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T15:06:09.856+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T15:06:09.857+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@5c48b500]
+2026-05-16T15:06:09.878+08:00 DEBUG 3556 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T15:06:09.879+08:00  INFO 3556 --- [http-nio-8080-exec-1] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000003",
+    "fullName": "Dan Pearson",
+    "email": "dan.pearson@email.com",
+    "telephoneNo": "012-34567890" 
+}; responseCode=200; responseBody={"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"}; timeTaken=512
+2026-05-16T15:56:55.210+08:00  INFO 3556 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T15:56:55.252+08:00  INFO 3556 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T15:56:55.259+08:00  INFO 3556 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T15:56:55.267+08:00  INFO 3556 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T15:56:55.271+08:00  INFO 3556 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T16:02:02.360+08:00  INFO 58300 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 58300 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding)
+2026-05-16T16:02:02.369+08:00  INFO 58300 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T16:02:03.875+08:00  INFO 58300 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T16:02:04.037+08:00  INFO 58300 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 133 ms. Found 1 JPA repository interface.
+2026-05-16T16:02:05.023+08:00  INFO 58300 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-16T16:02:05.037+08:00  INFO 58300 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T16:02:05.038+08:00  INFO 58300 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T16:02:05.114+08:00  INFO 58300 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T16:02:05.115+08:00  INFO 58300 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2595 ms
+2026-05-16T16:02:05.674+08:00  INFO 58300 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T16:02:05.798+08:00  INFO 58300 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T16:02:05.867+08:00  INFO 58300 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T16:02:06.442+08:00  INFO 58300 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T16:02:06.518+08:00  INFO 58300 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T16:02:07.406+08:00  INFO 58300 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 81a3ad89-a4ff-4f09-b3af-c5fd0f5663d9
+2026-05-16T16:02:07.410+08:00  INFO 58300 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T16:02:07.628+08:00  INFO 58300 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T16:02:08.897+08:00  INFO 58300 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T16:02:10.004+08:00  INFO 58300 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T16:02:10.734+08:00  WARN 58300 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T16:02:10.922+08:00 DEBUG 58300 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 4 mappings in 'requestMappingHandlerMapping'
+2026-05-16T16:02:11.089+08:00 DEBUG 58300 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T16:02:11.149+08:00 DEBUG 58300 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T16:02:11.261+08:00 DEBUG 58300 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T16:02:11.501+08:00  INFO 58300 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-16T16:02:11.517+08:00  INFO 58300 --- [main] org.example.Main                         : Started Main in 10.421 seconds (process running for 11.173)
+2026-05-16T16:02:15.907+08:00  INFO 58300 --- [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T16:02:15.908+08:00  INFO 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T16:02:15.908+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T16:02:15.908+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T16:02:15.909+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T16:02:15.911+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@394e504d
+2026-05-16T16:02:15.912+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@5b407336
+2026-05-16T16:02:15.914+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T16:02:15.915+08:00  INFO 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-05-16T16:02:15.977+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/api/customers", parameters={}
+2026-05-16T16:02:16.001+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers()
+2026-05-16T16:02:16.438+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0
+2026-05-16T16:02:16.566+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T16:02:16.571+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [[org.example.entity.Customer@25b1cf1b, org.example.entity.Customer@33d56870, org.example.entity.Cust (truncated)...]
+2026-05-16T16:02:16.648+08:00 DEBUG 58300 --- [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T16:02:16.651+08:00  INFO 58300 --- [http-nio-8080-exec-2] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody=[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"},{"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"}]; timeTaken=685
+2026-05-16T17:35:52.961+08:00  INFO 58300 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T17:35:53.007+08:00  INFO 58300 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T17:35:53.010+08:00  INFO 58300 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T17:35:53.013+08:00  INFO 58300 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T17:35:53.017+08:00  INFO 58300 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T17:46:56.216+08:00  INFO 44700 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 44700 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding)
+2026-05-16T17:46:56.228+08:00  INFO 44700 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T17:46:57.642+08:00  INFO 44700 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T17:46:57.824+08:00  INFO 44700 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 144 ms. Found 1 JPA repository interface.
+2026-05-16T17:46:58.925+08:00  INFO 44700 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-16T17:46:58.947+08:00  INFO 44700 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T17:46:58.947+08:00  INFO 44700 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T17:46:59.044+08:00  INFO 44700 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T17:46:59.045+08:00  INFO 44700 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2663 ms
+2026-05-16T17:46:59.572+08:00  INFO 44700 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T17:46:59.706+08:00  INFO 44700 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T17:46:59.819+08:00  INFO 44700 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T17:47:00.370+08:00  INFO 44700 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T17:47:00.433+08:00  INFO 44700 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T17:47:01.406+08:00  INFO 44700 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 477b9b8b-0e13-42b4-b1d2-511caa9de9e3
+2026-05-16T17:47:01.410+08:00  INFO 44700 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T17:47:01.653+08:00  INFO 44700 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T17:47:03.103+08:00  INFO 44700 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T17:47:04.309+08:00  INFO 44700 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T17:47:05.052+08:00  WARN 44700 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T17:47:05.234+08:00 DEBUG 44700 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
+2026-05-16T17:47:05.394+08:00 DEBUG 44700 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T17:47:05.456+08:00 DEBUG 44700 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T17:47:05.554+08:00 DEBUG 44700 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T17:47:05.792+08:00  INFO 44700 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-16T17:47:05.809+08:00  INFO 44700 --- [main] org.example.Main                         : Started Main in 11.059 seconds (process running for 11.851)
+2026-05-16T17:47:15.178+08:00  INFO 44700 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T17:47:15.180+08:00  INFO 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T17:47:15.180+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T17:47:15.180+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T17:47:15.181+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T17:47:15.182+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@394e504d
+2026-05-16T17:47:15.182+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@5b407336
+2026-05-16T17:47:15.183+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T17:47:15.183+08:00  INFO 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-16T17:47:15.209+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : GET "/api/customers", parameters={}
+2026-05-16T17:47:15.228+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T17:47:15.568+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T17:47:15.726+08:00  WARN 44700 --- [http-nio-8080-exec-1] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-05-16T17:47:15.741+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T17:47:15.744+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 1 containing org.example.entity.Customer instances]
+2026-05-16T17:47:15.797+08:00 DEBUG 44700 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T17:47:15.798+08:00  INFO 44700 --- [http-nio-8080-exec-1] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"},{"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"}],"pageable":{"pageNumber":0,"pageSize":20,"sort":{"empty":true,"unsorted":true,"sorted":false},"offset":0,"unpaged":false,"paged":true},"last":true,"totalElements":3,"totalPages":1,"size":20,"number":0,"sort":{"empty":true,"unsorted":true,"sorted":false},"first":true,"numberOfElements":3,"empty":false}; timeTaken=598
+2026-05-16T17:48:04.144+08:00 DEBUG 44700 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=0&size2", parameters={masked}
+2026-05-16T17:48:04.144+08:00 DEBUG 44700 --- [http-nio-8080-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T17:48:04.164+08:00 DEBUG 44700 --- [http-nio-8080-exec-3] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T17:48:04.177+08:00 DEBUG 44700 --- [http-nio-8080-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T17:48:04.179+08:00 DEBUG 44700 --- [http-nio-8080-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 1 containing org.example.entity.Customer instances]
+2026-05-16T17:48:04.180+08:00 DEBUG 44700 --- [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T17:48:04.180+08:00  INFO 44700 --- [http-nio-8080-exec-3] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"},{"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"}],"pageable":{"pageNumber":0,"pageSize":20,"sort":{"empty":true,"unsorted":true,"sorted":false},"offset":0,"unpaged":false,"paged":true},"last":true,"totalElements":3,"totalPages":1,"size":20,"number":0,"sort":{"empty":true,"unsorted":true,"sorted":false},"first":true,"numberOfElements":3,"empty":false}; timeTaken=37
+2026-05-16T17:48:55.942+08:00 DEBUG 44700 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/api/customers/00000002", parameters={}
+2026-05-16T17:48:55.944+08:00 DEBUG 44700 --- [http-nio-8080-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getCustomerById(String)
+2026-05-16T17:48:55.993+08:00 DEBUG 44700 --- [http-nio-8080-exec-4] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T17:48:56.002+08:00 DEBUG 44700 --- [http-nio-8080-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T17:48:56.003+08:00 DEBUG 44700 --- [http-nio-8080-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@3f1a93d0]
+2026-05-16T17:48:56.003+08:00 DEBUG 44700 --- [http-nio-8080-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T17:48:56.003+08:00  INFO 44700 --- [http-nio-8080-exec-4] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers/00000002; requestBody=; responseCode=200; responseBody={"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"}; timeTaken=61
+2026-05-16T17:49:00.637+08:00 DEBUG 44700 --- [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/api/customers/00000003", parameters={}
+2026-05-16T17:49:00.638+08:00 DEBUG 44700 --- [http-nio-8080-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getCustomerById(String)
+2026-05-16T17:49:00.641+08:00 DEBUG 44700 --- [http-nio-8080-exec-5] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T17:49:00.649+08:00 DEBUG 44700 --- [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T17:49:00.649+08:00 DEBUG 44700 --- [http-nio-8080-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@57e9798a]
+2026-05-16T17:49:00.649+08:00 DEBUG 44700 --- [http-nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T17:49:00.649+08:00  INFO 44700 --- [http-nio-8080-exec-5] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers/00000003; requestBody=; responseCode=200; responseBody={"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"}; timeTaken=12
+2026-05-16T17:50:15.468+08:00 DEBUG 44700 --- [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=0&size=1", parameters={masked}
+2026-05-16T17:50:15.469+08:00 DEBUG 44700 --- [http-nio-8080-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T17:50:15.483+08:00 DEBUG 44700 --- [http-nio-8080-exec-8] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T17:50:15.503+08:00 DEBUG 44700 --- [http-nio-8080-exec-8] org.hibernate.SQL                        : select count_big(c1_0.customer_id) from customers c1_0
+2026-05-16T17:50:15.509+08:00 DEBUG 44700 --- [http-nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T17:50:15.509+08:00 DEBUG 44700 --- [http-nio-8080-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 3 containing org.example.entity.Customer instances]
+2026-05-16T17:50:15.510+08:00 DEBUG 44700 --- [http-nio-8080-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T17:50:15.510+08:00  INFO 44700 --- [http-nio-8080-exec-8] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"}],"pageable":{"pageNumber":0,"pageSize":1,"sort":{"empty":true,"unsorted":true,"sorted":false},"offset":0,"unpaged":false,"paged":true},"last":false,"totalElements":3,"totalPages":3,"size":1,"number":0,"sort":{"empty":true,"unsorted":true,"sorted":false},"first":true,"numberOfElements":1,"empty":false}; timeTaken=42
+2026-05-16T17:50:24.191+08:00 DEBUG 44700 --- [http-nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=0&size=2", parameters={masked}
+2026-05-16T17:50:24.192+08:00 DEBUG 44700 --- [http-nio-8080-exec-9] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T17:50:24.196+08:00 DEBUG 44700 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T17:50:24.199+08:00 DEBUG 44700 --- [http-nio-8080-exec-9] org.hibernate.SQL                        : select count_big(c1_0.customer_id) from customers c1_0
+2026-05-16T17:50:24.202+08:00 DEBUG 44700 --- [http-nio-8080-exec-9] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T17:50:24.203+08:00 DEBUG 44700 --- [http-nio-8080-exec-9] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 2 containing org.example.entity.Customer instances]
+2026-05-16T17:50:24.204+08:00 DEBUG 44700 --- [http-nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T17:50:24.204+08:00  INFO 44700 --- [http-nio-8080-exec-9] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"}],"pageable":{"pageNumber":0,"pageSize":2,"sort":{"empty":true,"unsorted":true,"sorted":false},"offset":0,"unpaged":false,"paged":true},"last":false,"totalElements":3,"totalPages":2,"size":2,"number":0,"sort":{"empty":true,"unsorted":true,"sorted":false},"first":true,"numberOfElements":2,"empty":false}; timeTaken=13
+2026-05-16T18:09:31.544+08:00  INFO 44700 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T18:09:31.591+08:00  INFO 44700 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T18:09:31.594+08:00  INFO 44700 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T18:09:31.596+08:00  INFO 44700 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T18:09:31.600+08:00  INFO 44700 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T20:15:25.858+08:00  INFO 70048 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 70048 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding)
+2026-05-16T20:15:25.865+08:00  INFO 70048 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T20:15:27.141+08:00  INFO 70048 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T20:15:27.323+08:00  INFO 70048 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 156 ms. Found 1 JPA repository interface.
+2026-05-16T20:15:28.550+08:00  INFO 70048 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T20:15:28.569+08:00  INFO 70048 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T20:15:28.570+08:00  INFO 70048 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T20:15:28.698+08:00  INFO 70048 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T20:15:28.699+08:00  INFO 70048 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2721 ms
+2026-05-16T20:15:29.210+08:00  INFO 70048 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T20:15:29.325+08:00  INFO 70048 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T20:15:29.415+08:00  INFO 70048 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T20:15:30.070+08:00  INFO 70048 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T20:15:30.142+08:00  INFO 70048 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T20:15:30.980+08:00  INFO 70048 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 6279dd1a-a88d-43de-a2ab-0ed07d8d404e
+2026-05-16T20:15:30.985+08:00  INFO 70048 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T20:15:31.215+08:00  INFO 70048 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T20:15:32.880+08:00  INFO 70048 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T20:15:34.049+08:00  INFO 70048 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T20:15:34.827+08:00  WARN 70048 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T20:15:34.983+08:00 DEBUG 70048 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T20:15:35.031+08:00 DEBUG 70048 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T20:15:35.076+08:00 DEBUG 70048 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T20:15:35.153+08:00 DEBUG 70048 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T20:15:35.285+08:00  INFO 70048 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-05-16T20:15:35.299+08:00  INFO 70048 --- [main] org.example.Main                         : Started Main in 10.517 seconds (process running for 11.138)
+2026-05-16T20:15:56.304+08:00  INFO 70048 --- [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T20:15:56.304+08:00  INFO 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T20:15:56.305+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T20:15:56.305+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T20:15:56.305+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T20:15:56.306+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@2b18b308
+2026-05-16T20:15:56.306+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@52ab003b
+2026-05-16T20:15:56.307+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T20:15:56.307+08:00  INFO 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-16T20:15:56.335+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T20:15:56.352+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T20:15:56.477+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@689fe7ab]
+2026-05-16T20:15:56.595+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T20:15:56.715+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T20:15:56.766+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T20:15:56.767+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@7c8ad2a6]
+2026-05-16T20:15:56.781+08:00 DEBUG 70048 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T20:15:56.782+08:00  INFO 70048 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000004",
+    "fullName": "Lisa White",
+    "email": "anonymouse_1@email.com",
+    "telephoneNo": "018-12347890" 
+}; responseCode=200; responseBody={"customerId":"00000004","fullName":"Lisa White","email":"anonymouse_1@email.com","telephoneNo":"018-12347890"}; timeTaken=454
+2026-05-16T20:16:06.099+08:00 DEBUG 70048 --- [http-nio-8090-exec-3] o.s.web.servlet.DispatcherServlet        : GET "/api/customers/00000004", parameters={}
+2026-05-16T20:16:06.100+08:00 DEBUG 70048 --- [http-nio-8090-exec-3] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getCustomerById(String)
+2026-05-16T20:16:06.121+08:00 DEBUG 70048 --- [http-nio-8090-exec-3] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T20:16:06.129+08:00 DEBUG 70048 --- [http-nio-8090-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T20:16:06.130+08:00 DEBUG 70048 --- [http-nio-8090-exec-3] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@1c23d014]
+2026-05-16T20:16:06.131+08:00 DEBUG 70048 --- [http-nio-8090-exec-3] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T20:16:06.131+08:00  INFO 70048 --- [http-nio-8090-exec-3] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers/00000004; requestBody=; responseCode=200; responseBody={"customerId":"00000004","fullName":"Lisa White","email":"anonymouse_1@email.com","telephoneNo":"018-12347890"}; timeTaken=32
+2026-05-16T20:16:11.532+08:00 DEBUG 70048 --- [http-nio-8090-exec-4] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=0&size=3", parameters={masked}
+2026-05-16T20:16:11.533+08:00 DEBUG 70048 --- [http-nio-8090-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T20:16:11.685+08:00 DEBUG 70048 --- [http-nio-8090-exec-4] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T20:16:11.707+08:00 DEBUG 70048 --- [http-nio-8090-exec-4] org.hibernate.SQL                        : select count_big(c1_0.customer_id) from customers c1_0
+2026-05-16T20:16:11.719+08:00  WARN 70048 --- [http-nio-8090-exec-4] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-05-16T20:16:11.723+08:00 DEBUG 70048 --- [http-nio-8090-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T20:16:11.724+08:00 DEBUG 70048 --- [http-nio-8090-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 2 containing org.example.entity.Customer instances]
+2026-05-16T20:16:11.739+08:00 DEBUG 70048 --- [http-nio-8090-exec-4] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T20:16:11.739+08:00  INFO 70048 --- [http-nio-8090-exec-4] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"},{"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"}],"pageable":{"pageNumber":0,"pageSize":3,"sort":{"empty":true,"sorted":false,"unsorted":true},"offset":0,"paged":true,"unpaged":false},"last":false,"totalPages":2,"totalElements":4,"first":true,"size":3,"number":0,"sort":{"empty":true,"sorted":false,"unsorted":true},"numberOfElements":3,"empty":false}; timeTaken=207
+2026-05-16T20:17:26.530+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] o.s.web.servlet.DispatcherServlet        : POST "/external/accessToken", parameters={}
+2026-05-16T20:17:26.531+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.ExternalAccessTokenController#getAccessToken(AccessTokenRequestDTO)
+2026-05-16T20:17:26.538+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.dto.AccessTokenRequestDTO@172bc260]
+2026-05-16T20:17:26.580+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] o.s.web.client.RestTemplate              : HTTP POST http://localhost:8080/sim-RestfulWS/api/accessToken
+2026-05-16T20:17:26.602+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2026-05-16T20:17:26.604+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] o.s.web.client.RestTemplate              : Writing [org.example.dto.AccessTokenRequestDTO@172bc260] with org.springframework.http.converter.json.MappingJackson2HttpMessageConverter
+2026-05-16T20:17:26.836+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] o.s.web.client.RestTemplate              : Response 200 OK
+2026-05-16T20:17:26.838+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] o.s.web.client.RestTemplate              : Reading to [org.example.dto.AccessTokenResponseDTO]
+2026-05-16T20:17:26.845+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T20:17:26.846+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.dto.AccessTokenResponseDTO@15ae2008]
+2026-05-16T20:17:26.848+08:00 DEBUG 70048 --- [http-nio-8090-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T20:17:26.848+08:00  INFO 70048 --- [http-nio-8090-exec-7] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/external/accessToken; requestBody={
+    "client_id": "1234",
+    "client_secret": "19c8ad7914f8cd98e10d1cad8e0bb31a"
+}; responseCode=200; responseBody={"expireIn":"36000","access_token":"688f35b2-661e-462b-90fa-c21fa8683a38_34c03276-f095-43c8-bb56-08c304ad573d_02248f9b-ba39-4bfd-bda7-4b7dd54ed592","expires_in":"36000","token_type":"Bearer"}; timeTaken=318
+2026-05-16T20:24:11.298+08:00  INFO 70048 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T20:24:11.416+08:00  INFO 70048 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T20:24:11.422+08:00  INFO 70048 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T20:24:11.425+08:00  INFO 70048 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T20:24:11.433+08:00  INFO 70048 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T21:07:20.921+08:00  INFO 67300 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 67300 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\CustomerOnboarding)
+2026-05-16T21:07:20.925+08:00  INFO 67300 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T21:07:22.142+08:00  INFO 67300 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T21:07:22.304+08:00  INFO 67300 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 129 ms. Found 1 JPA repository interface.
+2026-05-16T21:07:23.247+08:00  INFO 67300 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T21:07:23.258+08:00  INFO 67300 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T21:07:23.258+08:00  INFO 67300 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T21:07:23.361+08:00  INFO 67300 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T21:07:23.361+08:00  INFO 67300 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2331 ms
+2026-05-16T21:07:24.017+08:00  INFO 67300 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T21:07:24.213+08:00  INFO 67300 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T21:07:24.346+08:00  INFO 67300 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T21:07:25.154+08:00  INFO 67300 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T21:07:25.253+08:00  INFO 67300 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T21:07:26.275+08:00  INFO 67300 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 406a17ba-42ff-4b3b-8311-e43ef0eaba94
+2026-05-16T21:07:26.278+08:00  INFO 67300 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T21:07:26.520+08:00  INFO 67300 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T21:07:28.188+08:00  INFO 67300 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T21:07:29.333+08:00  INFO 67300 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T21:07:30.302+08:00  WARN 67300 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T21:07:30.456+08:00 DEBUG 67300 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T21:07:30.515+08:00 DEBUG 67300 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T21:07:30.565+08:00 DEBUG 67300 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T21:07:30.665+08:00 DEBUG 67300 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T21:07:30.866+08:00  INFO 67300 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-05-16T21:07:30.885+08:00  INFO 67300 --- [main] org.example.Main                         : Started Main in 11.039 seconds (process running for 11.657)
+2026-05-16T21:12:21.414+08:00  INFO 67300 --- [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T21:12:21.415+08:00  INFO 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T21:12:21.415+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T21:12:21.415+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T21:12:21.416+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T21:12:21.417+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@2b18b308
+2026-05-16T21:12:21.417+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@52ab003b
+2026-05-16T21:12:21.418+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T21:12:21.418+08:00  INFO 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-16T21:12:21.456+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/external/accessToken", parameters={}
+2026-05-16T21:12:21.474+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.ExternalAccessTokenController#getAccessToken(AccessTokenRequestDTO)
+2026-05-16T21:12:21.640+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.dto.AccessTokenRequestDTO@51ef4a4]
+2026-05-16T21:12:21.703+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.client.RestTemplate              : HTTP POST http://localhost:8080/sim-RestfulWS/api/accessToken
+2026-05-16T21:12:21.732+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
+2026-05-16T21:12:21.767+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.client.RestTemplate              : Writing [org.example.dto.AccessTokenRequestDTO@51ef4a4] with org.springframework.http.converter.json.MappingJackson2HttpMessageConverter
+2026-05-16T21:12:21.929+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.client.RestTemplate              : Response 200 OK
+2026-05-16T21:12:21.934+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.client.RestTemplate              : Reading to [org.example.dto.AccessTokenResponseDTO]
+2026-05-16T21:12:21.949+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T21:12:21.950+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.dto.AccessTokenResponseDTO@4d39ec06]
+2026-05-16T21:12:21.962+08:00 DEBUG 67300 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T21:12:21.963+08:00  INFO 67300 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/external/accessToken; requestBody={
+    "client_id": "1234",
+    "client_secret": "19c8ad7914f8cd98e10d1cad8e0bb31a"
+}; responseCode=200; responseBody={"access_token":"43a74477-2a9a-4edf-890b-d455d14b878e_f4ccd3af-94b3-45ba-9935-8cc68ec8205a_e18471a6-1e17-4472-b640-fb8566f75655","expires_in":36000,"token_type":"Bearer"}; timeTaken=518
+2026-05-16T21:12:30.497+08:00  INFO 67300 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T21:12:30.539+08:00  INFO 67300 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T21:12:30.543+08:00  INFO 67300 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T21:12:30.545+08:00  INFO 67300 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T21:12:30.548+08:00  INFO 67300 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T22:20:16.887+08:00  INFO 61404 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 61404 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding)
+2026-05-16T22:20:16.900+08:00  INFO 61404 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T22:20:19.811+08:00  INFO 61404 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T22:20:20.174+08:00  INFO 61404 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 308 ms. Found 1 JPA repository interface.
+2026-05-16T22:20:22.698+08:00  INFO 61404 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T22:20:22.740+08:00  INFO 61404 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T22:20:22.740+08:00  INFO 61404 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T22:20:22.914+08:00  INFO 61404 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T22:20:22.915+08:00  INFO 61404 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5710 ms
+2026-05-16T22:20:23.867+08:00  INFO 61404 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T22:20:24.147+08:00  INFO 61404 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T22:20:24.375+08:00  INFO 61404 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T22:20:24.844+08:00  INFO 123740 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 123740 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding)
+2026-05-16T22:20:24.856+08:00  INFO 123740 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T22:20:25.771+08:00  INFO 61404 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T22:20:25.892+08:00  INFO 61404 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T22:20:27.470+08:00  INFO 61404 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: ef528342-3c39-443e-8128-da8cc5991832
+2026-05-16T22:20:27.476+08:00  INFO 61404 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T22:20:27.631+08:00  INFO 123740 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T22:20:27.819+08:00  INFO 61404 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T22:20:27.911+08:00  INFO 123740 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 243 ms. Found 1 JPA repository interface.
+2026-05-16T22:20:30.311+08:00  INFO 123740 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T22:20:30.346+08:00  INFO 123740 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T22:20:30.347+08:00  INFO 123740 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T22:20:30.582+08:00  INFO 123740 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T22:20:30.582+08:00  INFO 123740 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 5446 ms
+2026-05-16T22:20:30.915+08:00  INFO 61404 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T22:20:31.406+08:00  INFO 123740 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T22:20:31.608+08:00  INFO 123740 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T22:20:31.723+08:00  INFO 123740 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T22:20:32.576+08:00  INFO 61404 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:20:32.623+08:00  INFO 123740 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T22:20:32.709+08:00  INFO 123740 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T22:20:34.070+08:00  WARN 61404 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T22:20:34.170+08:00  INFO 123740 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: b7c4553d-4e8b-45ff-aba7-84f55ae004fc
+2026-05-16T22:20:34.175+08:00  INFO 123740 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T22:20:34.310+08:00 DEBUG 61404 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T22:20:34.386+08:00 DEBUG 61404 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T22:20:34.409+08:00  INFO 123740 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T22:20:34.464+08:00 DEBUG 61404 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T22:20:34.673+08:00 DEBUG 61404 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T22:20:34.933+08:00  INFO 61404 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-05-16T22:20:34.962+08:00  INFO 61404 --- [main] org.example.Main                         : Started Main in 20.656 seconds (process running for 22.577)
+2026-05-16T22:20:36.810+08:00  INFO 123740 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T22:20:37.169+08:00  INFO 123740 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:20:38.306+08:00  WARN 123740 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T22:20:38.602+08:00 DEBUG 123740 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T22:20:38.685+08:00 DEBUG 123740 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T22:20:38.761+08:00 DEBUG 123740 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T22:20:38.893+08:00 DEBUG 123740 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T22:20:39.142+08:00  WARN 123740 --- [main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-05-16T22:20:39.144+08:00  INFO 123740 --- [main] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:20:39.149+08:00  INFO 123740 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T22:20:39.405+08:00  INFO 123740 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T22:20:39.435+08:00  INFO 123740 --- [main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-05-16T22:20:39.489+08:00 ERROR 123740 --- [main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8090 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8090 or configure this application to listen on another port.
+
+2026-05-16T22:20:55.598+08:00  INFO 61404 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T22:20:55.656+08:00  INFO 61404 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T22:20:55.658+08:00  INFO 61404 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:20:55.661+08:00  INFO 61404 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T22:20:55.664+08:00  INFO 61404 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T22:21:11.955+08:00  INFO 117080 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 117080 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding)
+2026-05-16T22:21:11.961+08:00  INFO 117080 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T22:21:13.562+08:00  INFO 117080 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T22:21:13.734+08:00  INFO 117080 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 142 ms. Found 1 JPA repository interface.
+2026-05-16T22:21:14.894+08:00  INFO 117080 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T22:21:14.909+08:00  INFO 117080 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T22:21:14.910+08:00  INFO 117080 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T22:21:14.977+08:00  INFO 117080 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T22:21:14.978+08:00  INFO 117080 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2814 ms
+2026-05-16T22:21:15.579+08:00  INFO 117080 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T22:21:15.750+08:00  INFO 117080 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T22:21:15.826+08:00  INFO 117080 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T22:21:16.520+08:00  INFO 117080 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T22:21:16.648+08:00  INFO 117080 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T22:21:17.865+08:00  INFO 117080 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: d3cfd57b-cb2a-4b6c-8cb7-864f4a14f81b
+2026-05-16T22:21:17.867+08:00  INFO 117080 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T22:21:18.159+08:00  INFO 117080 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T22:21:19.642+08:00  INFO 117080 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T22:21:21.451+08:00  INFO 117080 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:21:22.507+08:00  WARN 117080 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T22:21:22.792+08:00 DEBUG 117080 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T22:21:22.868+08:00 DEBUG 117080 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T22:21:22.947+08:00 DEBUG 117080 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T22:21:23.155+08:00 DEBUG 117080 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T22:21:23.406+08:00  INFO 117080 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-05-16T22:21:23.428+08:00  INFO 117080 --- [main] org.example.Main                         : Started Main in 12.85 seconds (process running for 13.68)
+2026-05-16T22:22:22.278+08:00  INFO 117080 --- [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T22:22:22.278+08:00  INFO 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T22:22:22.279+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T22:22:22.279+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T22:22:22.279+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T22:22:22.279+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1d51b6a8
+2026-05-16T22:22:22.280+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@21f94fe3
+2026-05-16T22:22:22.280+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T22:22:22.280+08:00  INFO 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-16T22:22:22.334+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T22:22:22.350+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T22:22:22.490+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@778db184]
+2026-05-16T22:22:22.675+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T22:22:22.853+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T22:22:22.894+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T22:22:22.897+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@2ef665f4]
+2026-05-16T22:22:22.915+08:00 DEBUG 117080 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T22:22:22.915+08:00  INFO 117080 --- [http-nio-8090-exec-1] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000005",
+    "fullName": "Walter White",
+    "email": "anonymouse_99@email.com",
+    "telephoneNo": "012-22344561" 
+}; responseCode=200; responseBody={"customerId":"00000005","fullName":"Walter White","email":"anonymouse_99@email.com","telephoneNo":"012-22344561"}; timeTaken=589
+2026-05-16T22:24:50.187+08:00  INFO 117080 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T22:24:50.235+08:00  INFO 117080 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T22:24:50.237+08:00  INFO 117080 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:24:50.239+08:00  INFO 117080 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T22:24:50.242+08:00  INFO 117080 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T22:42:42.065+08:00  INFO 99996 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 99996 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding)
+2026-05-16T22:42:42.077+08:00  INFO 99996 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T22:42:44.203+08:00  INFO 99996 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T22:42:44.388+08:00  INFO 99996 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 152 ms. Found 1 JPA repository interface.
+2026-05-16T22:42:45.814+08:00  INFO 99996 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T22:42:45.835+08:00  INFO 99996 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T22:42:45.836+08:00  INFO 99996 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T22:42:45.923+08:00  INFO 99996 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T22:42:45.923+08:00  INFO 99996 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3634 ms
+2026-05-16T22:42:46.546+08:00  INFO 99996 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T22:42:46.775+08:00  INFO 99996 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T22:42:46.879+08:00  INFO 99996 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T22:42:47.739+08:00  INFO 99996 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T22:42:47.806+08:00  INFO 99996 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T22:42:48.792+08:00  INFO 99996 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: c982ca53-af25-4d48-ac86-45d62b4d9aab
+2026-05-16T22:42:48.795+08:00  INFO 99996 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T22:42:49.018+08:00  INFO 99996 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T22:42:50.293+08:00  INFO 99996 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T22:42:51.517+08:00  INFO 99996 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:42:52.416+08:00  WARN 99996 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T22:42:52.630+08:00 DEBUG 99996 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T22:42:52.705+08:00 DEBUG 99996 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T22:42:52.786+08:00 DEBUG 99996 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T22:42:52.910+08:00 DEBUG 99996 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T22:42:53.123+08:00  INFO 99996 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-05-16T22:42:53.144+08:00  INFO 99996 --- [main] org.example.Main                         : Started Main in 13.129 seconds (process running for 14.438)
+2026-05-16T22:44:16.569+08:00  INFO 99996 --- [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T22:44:16.569+08:00  INFO 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T22:44:16.570+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T22:44:16.570+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T22:44:16.570+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T22:44:16.571+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1d51b6a8
+2026-05-16T22:44:16.572+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@21f94fe3
+2026-05-16T22:44:16.572+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T22:44:16.573+08:00  INFO 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-16T22:44:16.610+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T22:44:16.627+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T22:44:16.781+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@3753b498]
+2026-05-16T22:44:16.901+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T22:44:17.003+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T22:44:17.083+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T22:44:17.085+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@fadb635]
+2026-05-16T22:44:17.109+08:00 DEBUG 99996 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T22:44:17.110+08:00  INFO 99996 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000006",
+    "fullName": "Jenny Jackson",
+    "email": "jennie.12_99@email.com",
+    "telephoneNo": "03-48372092" 
+}; responseCode=200; responseBody={"customerId":"00000006","fullName":"Jenny Jackson","email":"jennie.12_99@email.com","telephoneNo":"03-48372092"}; timeTaken=507
+2026-05-16T22:45:25.532+08:00 DEBUG 99996 --- [http-nio-8090-exec-5] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T22:45:25.533+08:00 DEBUG 99996 --- [http-nio-8090-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T22:45:25.535+08:00 DEBUG 99996 --- [http-nio-8090-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@3622726f]
+2026-05-16T22:45:25.548+08:00 DEBUG 99996 --- [http-nio-8090-exec-5] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T22:45:25.554+08:00 DEBUG 99996 --- [http-nio-8090-exec-5] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T22:45:25.564+08:00 DEBUG 99996 --- [http-nio-8090-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T22:45:25.565+08:00 DEBUG 99996 --- [http-nio-8090-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@79d890e0]
+2026-05-16T22:45:25.565+08:00 DEBUG 99996 --- [http-nio-8090-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T22:45:25.565+08:00  INFO 99996 --- [http-nio-8090-exec-5] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000007",
+    "fullName": "Betty White",
+    "email": "catsarecute@email.com",
+    "telephoneNo": "011-43372092" 
+}; responseCode=200; responseBody={"customerId":"00000007","fullName":"Betty White","email":"catsarecute@email.com","telephoneNo":"011-43372092"}; timeTaken=33
+2026-05-16T22:45:54.822+08:00 DEBUG 99996 --- [http-nio-8090-exec-6] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T22:45:54.823+08:00 DEBUG 99996 --- [http-nio-8090-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T22:45:54.824+08:00 DEBUG 99996 --- [http-nio-8090-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@55c7a235]
+2026-05-16T22:45:54.829+08:00 DEBUG 99996 --- [http-nio-8090-exec-6] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T22:45:54.830+08:00 DEBUG 99996 --- [http-nio-8090-exec-6] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T22:45:54.836+08:00 DEBUG 99996 --- [http-nio-8090-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T22:45:54.836+08:00 DEBUG 99996 --- [http-nio-8090-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@1a3d5cc6]
+2026-05-16T22:45:54.836+08:00 DEBUG 99996 --- [http-nio-8090-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T22:45:54.837+08:00  INFO 99996 --- [http-nio-8090-exec-6] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000008",
+    "fullName": "Max Verstappan Jr",
+    "email": "podiumfinish1@email.com",
+    "telephoneNo": "06-43323092" 
+}; responseCode=200; responseBody={"customerId":"00000008","fullName":"Max Verstappan Jr","email":"podiumfinish1@email.com","telephoneNo":"06-43323092"}; timeTaken=15
+2026-05-16T22:46:28.568+08:00 DEBUG 99996 --- [http-nio-8090-exec-7] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T22:46:28.569+08:00 DEBUG 99996 --- [http-nio-8090-exec-7] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T22:46:28.569+08:00 DEBUG 99996 --- [http-nio-8090-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@404bf663]
+2026-05-16T22:46:28.576+08:00 DEBUG 99996 --- [http-nio-8090-exec-7] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T22:46:28.592+08:00 DEBUG 99996 --- [http-nio-8090-exec-7] org.hibernate.SQL                        : update customers set email=?,full_name=?,telephone_no=? where customer_id=?
+2026-05-16T22:46:28.606+08:00 DEBUG 99996 --- [http-nio-8090-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T22:46:28.607+08:00 DEBUG 99996 --- [http-nio-8090-exec-7] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@6f9ee56e]
+2026-05-16T22:46:28.607+08:00 DEBUG 99996 --- [http-nio-8090-exec-7] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T22:46:28.607+08:00  INFO 99996 --- [http-nio-8090-exec-7] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000008",
+    "fullName": "Junior Jackson Sr",
+    "email": "hehebillie121@email.com",
+    "telephoneNo": "01-4123531" 
+}; responseCode=200; responseBody={"customerId":"00000008","fullName":"Junior Jackson Sr","email":"hehebillie121@email.com","telephoneNo":"01-4123531"}; timeTaken=39
+2026-05-16T22:51:15.366+08:00  INFO 99996 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T22:51:15.406+08:00  INFO 99996 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T22:51:15.409+08:00  INFO 99996 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:51:15.412+08:00  INFO 99996 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T22:51:15.415+08:00  INFO 99996 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T22:52:48.329+08:00  INFO 81120 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 81120 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding)
+2026-05-16T22:52:48.338+08:00  INFO 81120 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T22:52:49.457+08:00  INFO 81120 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T22:52:49.577+08:00  INFO 81120 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 93 ms. Found 1 JPA repository interface.
+2026-05-16T22:52:50.488+08:00  INFO 81120 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T22:52:50.499+08:00  INFO 81120 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T22:52:50.499+08:00  INFO 81120 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T22:52:50.570+08:00  INFO 81120 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T22:52:50.571+08:00  INFO 81120 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2127 ms
+2026-05-16T22:52:51.018+08:00  INFO 81120 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T22:52:51.140+08:00  INFO 81120 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T22:52:51.219+08:00  INFO 81120 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T22:52:51.799+08:00  INFO 81120 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T22:52:51.859+08:00  INFO 81120 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T22:52:52.705+08:00  INFO 81120 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: d286a798-0617-4661-aa93-91e862ec78c1
+2026-05-16T22:52:52.707+08:00  INFO 81120 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T22:52:52.968+08:00  INFO 81120 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T22:52:54.410+08:00  INFO 81120 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T22:52:55.486+08:00  INFO 81120 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:52:56.404+08:00  WARN 81120 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T22:52:56.573+08:00 DEBUG 81120 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T22:52:56.623+08:00 DEBUG 81120 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T22:52:56.662+08:00 DEBUG 81120 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T22:52:56.730+08:00 DEBUG 81120 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T22:52:56.853+08:00  INFO 81120 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-05-16T22:52:56.864+08:00  INFO 81120 --- [main] org.example.Main                         : Started Main in 9.541 seconds (process running for 10.096)
+2026-05-16T22:53:21.970+08:00  INFO 81120 --- [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T22:53:21.971+08:00  INFO 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T22:53:21.971+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T22:53:21.971+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T22:53:21.971+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T22:53:21.973+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1d51b6a8
+2026-05-16T22:53:21.973+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@21f94fe3
+2026-05-16T22:53:21.974+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T22:53:21.974+08:00  INFO 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-16T22:53:22.000+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T22:53:22.017+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T22:53:22.138+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@212b9632]
+2026-05-16T22:53:22.240+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T22:53:22.341+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T22:53:22.384+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T22:53:22.386+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@9fc3b]
+2026-05-16T22:53:22.397+08:00 DEBUG 81120 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T22:53:22.397+08:00  INFO 81120 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : START PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000010",
+    "fullName": "Jerome Thompson",
+    "email": "dankdan1972@email.com",
+    "telephoneNo": "015-4323431" 
+}
+2026-05-16T22:53:22.397+08:00  INFO 81120 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: responseCode=200; responseBody={"customerId":"00000010","fullName":"Jerome Thompson","email":"dankdan1972@email.com","telephoneNo":"015-4323431"}; timeTaken=404
+2026-05-16T22:55:40.631+08:00  INFO 81120 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T22:55:40.670+08:00  INFO 81120 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T22:55:40.672+08:00  INFO 81120 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:55:40.674+08:00  INFO 81120 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T22:55:40.677+08:00  INFO 81120 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T22:58:55.895+08:00  INFO 67780 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 67780 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding)
+2026-05-16T22:58:55.906+08:00  INFO 67780 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T22:58:58.023+08:00  INFO 67780 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T22:58:58.267+08:00  INFO 67780 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 202 ms. Found 1 JPA repository interface.
+2026-05-16T22:58:59.696+08:00  INFO 67780 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T22:58:59.718+08:00  INFO 67780 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T22:58:59.719+08:00  INFO 67780 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T22:58:59.830+08:00  INFO 67780 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T22:58:59.831+08:00  INFO 67780 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3714 ms
+2026-05-16T22:59:00.588+08:00  INFO 67780 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T22:59:00.709+08:00  INFO 67780 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T22:59:00.783+08:00  INFO 67780 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T22:59:01.429+08:00  INFO 67780 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T22:59:01.518+08:00  INFO 67780 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T22:59:02.547+08:00  INFO 67780 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 82e17d6c-5fea-432c-a837-9c3424c278c7
+2026-05-16T22:59:02.549+08:00  INFO 67780 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T22:59:02.775+08:00  INFO 67780 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T22:59:04.112+08:00  INFO 67780 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T22:59:05.493+08:00  INFO 67780 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T22:59:06.315+08:00  WARN 67780 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T22:59:06.481+08:00 DEBUG 67780 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T22:59:06.543+08:00 DEBUG 67780 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T22:59:06.608+08:00 DEBUG 67780 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T22:59:06.716+08:00 DEBUG 67780 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T22:59:06.944+08:00  INFO 67780 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-05-16T22:59:06.968+08:00  INFO 67780 --- [main] org.example.Main                         : Started Main in 13.254 seconds (process running for 14.659)
+2026-05-16T22:59:36.265+08:00  INFO 67780 --- [http-nio-8090-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T22:59:36.265+08:00  INFO 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T22:59:36.266+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T22:59:36.266+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T22:59:36.266+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T22:59:36.267+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@3d01b609
+2026-05-16T22:59:36.268+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@3e755d5f
+2026-05-16T22:59:36.268+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T22:59:36.268+08:00  INFO 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-05-16T22:59:36.306+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T22:59:36.326+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T22:59:36.482+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@59ea1916]
+2026-05-16T22:59:36.597+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T22:59:36.700+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T22:59:36.741+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T22:59:36.742+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@3fc6415a]
+2026-05-16T22:59:36.755+08:00 DEBUG 67780 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T22:59:36.757+08:00  INFO 67780 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : REQUEST RECEIVED: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000011",
+    "fullName": "Mira Gonzales",
+    "email": "miramira1@email.com",
+    "telephoneNo": "013-7862344" 
+}
+2026-05-16T22:59:36.757+08:00  INFO 67780 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : RESPONSE SENT: responseCode=200; responseBody={"customerId":"00000011","fullName":"Mira Gonzales","email":"miramira1@email.com","telephoneNo":"013-7862344"}; timeTaken=458
+2026-05-16T23:01:34.758+08:00  INFO 67780 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T23:01:34.801+08:00  INFO 67780 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T23:01:34.806+08:00  INFO 67780 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T23:01:34.806+08:00  INFO 67780 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T23:01:34.806+08:00  INFO 67780 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-16T23:02:08.687+08:00  INFO 56432 --- [main] org.example.Main                         : Starting Main using Java 17.0.15 with PID 56432 (C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding\target\classes started by SOPSUNSURE in C:\Users\SOPSUNSURE\OneDrive - SILVERLAKE AXIS LTD\Documents\j0lc\maybank\Intellij Project\Customer_CCOnboarding)
+2026-05-16T23:02:08.701+08:00  INFO 56432 --- [main] org.example.Main                         : No active profile set, falling back to 1 default profile: "default"
+2026-05-16T23:02:11.044+08:00  INFO 56432 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-16T23:02:11.270+08:00  INFO 56432 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 188 ms. Found 1 JPA repository interface.
+2026-05-16T23:02:12.894+08:00  INFO 56432 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-05-16T23:02:12.919+08:00  INFO 56432 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-16T23:02:12.920+08:00  INFO 56432 --- [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.41]
+2026-05-16T23:02:13.030+08:00  INFO 56432 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-16T23:02:13.031+08:00  INFO 56432 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 4133 ms
+2026-05-16T23:02:13.696+08:00  INFO 56432 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-16T23:02:13.883+08:00  INFO 56432 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.15.Final
+2026-05-16T23:02:13.996+08:00  INFO 56432 --- [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-16T23:02:14.954+08:00  INFO 56432 --- [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-16T23:02:15.035+08:00  INFO 56432 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-16T23:02:16.002+08:00  INFO 56432 --- [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: cbe8b3f7-8bcc-4576-a64b-cbdd29627189
+2026-05-16T23:02:16.006+08:00  INFO 56432 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-16T23:02:16.249+08:00  INFO 56432 --- [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-16T23:02:18.075+08:00  INFO 56432 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-16T23:02:19.176+08:00  INFO 56432 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T23:02:19.987+08:00  WARN 56432 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-16T23:02:20.186+08:00 DEBUG 56432 --- [main] s.w.s.m.m.a.RequestMappingHandlerMapping : 6 mappings in 'requestMappingHandlerMapping'
+2026-05-16T23:02:20.241+08:00 DEBUG 56432 --- [main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-05-16T23:02:20.308+08:00 DEBUG 56432 --- [main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
+2026-05-16T23:02:20.420+08:00 DEBUG 56432 --- [main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
+2026-05-16T23:02:20.621+08:00  INFO 56432 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8090 (http) with context path '/'
+2026-05-16T23:02:20.640+08:00  INFO 56432 --- [main] org.example.Main                         : Started Main in 13.678 seconds (process running for 14.634)
+2026-05-16T23:02:49.293+08:00  INFO 56432 --- [http-nio-8090-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-16T23:02:49.293+08:00  INFO 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-16T23:02:49.294+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected StandardServletMultipartResolver
+2026-05-16T23:02:49.294+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected AcceptHeaderLocaleResolver
+2026-05-16T23:02:49.294+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected FixedThemeResolver
+2026-05-16T23:02:49.295+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.view.DefaultRequestToViewNameTranslator@1d51b6a8
+2026-05-16T23:02:49.295+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Detected org.springframework.web.servlet.support.SessionFlashMapManager@21f94fe3
+2026-05-16T23:02:49.296+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : enableLoggingRequestDetails='false': request parameters and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-05-16T23:02:49.297+08:00  INFO 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-16T23:02:49.326+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T23:02:49.346+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T23:02:49.499+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@1b456be7]
+2026-05-16T23:02:49.610+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T23:02:49.720+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T23:02:49.767+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:02:49.768+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@165e97a8]
+2026-05-16T23:02:49.783+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:02:49.783+08:00  INFO 56432 --- [http-nio-8090-exec-1] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000012",
+    "fullName": "Danica Broke",
+    "email": "danicalms23@email.com",
+    "telephoneNo": "018-5934800" 
+}; responseCode=200; responseBody={"customerId":"00000012","fullName":"Danica Broke","email":"danicalms23@email.com","telephoneNo":"018-5934800"}; timeTaken=466
+2026-05-16T23:04:44.619+08:00 DEBUG 56432 --- [http-nio-8090-exec-5] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=1&size=1", parameters={masked}
+2026-05-16T23:04:44.620+08:00 DEBUG 56432 --- [http-nio-8090-exec-5] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T23:04:44.810+08:00 DEBUG 56432 --- [http-nio-8090-exec-5] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T23:04:44.838+08:00 DEBUG 56432 --- [http-nio-8090-exec-5] org.hibernate.SQL                        : select count_big(c1_0.customer_id) from customers c1_0
+2026-05-16T23:04:44.854+08:00  WARN 56432 --- [http-nio-8090-exec-5] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-05-16T23:04:44.859+08:00 DEBUG 56432 --- [http-nio-8090-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:04:44.859+08:00 DEBUG 56432 --- [http-nio-8090-exec-5] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 2 of 11 containing org.example.entity.Customer instances]
+2026-05-16T23:04:44.875+08:00 DEBUG 56432 --- [http-nio-8090-exec-5] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:04:44.876+08:00  INFO 56432 --- [http-nio-8090-exec-5] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"}],"pageable":{"pageNumber":1,"pageSize":1,"sort":{"empty":true,"sorted":false,"unsorted":true},"offset":1,"paged":true,"unpaged":false},"last":false,"totalPages":11,"totalElements":11,"size":1,"number":1,"sort":{"empty":true,"sorted":false,"unsorted":true},"first":false,"numberOfElements":1,"empty":false}; timeTaken=259
+2026-05-16T23:04:51.581+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=1&size=10", parameters={masked}
+2026-05-16T23:04:51.582+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T23:04:51.585+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T23:04:51.588+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:04:51.590+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 2 of 2 containing org.example.entity.Customer instances]
+2026-05-16T23:04:51.590+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:04:51.590+08:00  INFO 56432 --- [http-nio-8090-exec-6] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000012","fullName":"Danica Broke","email":"danicalms23@email.com","telephoneNo":"018-5934800"}],"pageable":{"pageNumber":1,"pageSize":10,"sort":{"empty":true,"sorted":false,"unsorted":true},"offset":10,"paged":true,"unpaged":false},"last":true,"totalPages":2,"totalElements":11,"size":10,"number":1,"sort":{"empty":true,"sorted":false,"unsorted":true},"first":false,"numberOfElements":1,"empty":false}; timeTaken=9
+2026-05-16T23:04:57.446+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=0&size=10", parameters={masked}
+2026-05-16T23:04:57.447+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T23:04:57.449+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T23:04:57.454+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] org.hibernate.SQL                        : select count_big(c1_0.customer_id) from customers c1_0
+2026-05-16T23:04:57.456+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:04:57.456+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 2 containing org.example.entity.Customer instances]
+2026-05-16T23:04:57.457+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:04:57.458+08:00  INFO 56432 --- [http-nio-8090-exec-8] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"},{"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"},{"customerId":"00000004","fullName":"Lisa White","email":"anonymouse_1@email.com","telephoneNo":"018-12347890"},{"customerId":"00000005","fullName":"Walter White","email":"anonymouse_99@email.com","telephoneNo":"012-22344561"},{"customerId":"00000006","fullName":"Jenny Jackson","email":"jennie.12_99@email.com","telephoneNo":"03-48372092"},{"customerId":"00000007","fullName":"Betty White","email":"catsarecute@email.com","telephoneNo":"011-43372092"},{"customerId":"00000008","fullName":"Junior Jackson Sr","email":"hehebillie121@email.com","telephoneNo":"01-4123531"},{"customerId":"00000010","fullName":"Jerome Thompson","email":"dankdan1972@email.com","telephoneNo":"015-4323431"},{"customerId":"00000011","fullName":"Mira Gonzales","email":"miramira1@email.com","telephoneNo":"013-7862344"}],"pageable":{"pageNumber":0,"pageSize":10,"sort":{"empty":true,"sorted":false,"unsorted":true},"offset":0,"paged":true,"unpaged":false},"last":false,"totalPages":2,"totalElements":11,"size":10,"number":0,"sort":{"empty":true,"sorted":false,"unsorted":true},"first":true,"numberOfElements":10,"empty":false}; timeTaken=12
+2026-05-16T23:06:15.595+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=1&size=10", parameters={masked}
+2026-05-16T23:06:15.596+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T23:06:15.614+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T23:06:15.627+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:06:15.629+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 2 of 2 containing org.example.entity.Customer instances]
+2026-05-16T23:06:15.631+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:06:15.631+08:00  INFO 56432 --- [http-nio-8090-exec-10] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000012","fullName":"Danica Broke","email":"danicalms23@email.com","telephoneNo":"018-5934800"}],"pageable":{"pageNumber":1,"pageSize":10,"sort":{"empty":true,"sorted":false,"unsorted":true},"offset":10,"paged":true,"unpaged":false},"last":true,"totalPages":2,"totalElements":11,"size":10,"number":1,"sort":{"empty":true,"sorted":false,"unsorted":true},"first":false,"numberOfElements":1,"empty":false}; timeTaken=36
+2026-05-16T23:07:00.293+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T23:07:00.294+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T23:07:00.296+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@153ec472]
+2026-05-16T23:07:00.311+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T23:07:00.316+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T23:07:00.324+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:07:00.324+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [org.example.entity.Customer@11591a87]
+2026-05-16T23:07:00.325+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:07:00.325+08:00  INFO 56432 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "0000009",
+    "fullName": "Julie Fred",
+    "email": "julie.jill@email.com",
+    "telephoneNo": "015-1230000" 
+}; responseCode=200; responseBody={"customerId":"0000009","fullName":"Julie Fred","email":"julie.jill@email.com","telephoneNo":"015-1230000"}; timeTaken=32
+2026-05-16T23:07:13.824+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T23:07:13.825+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T23:07:13.826+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@7e775ac0]
+2026-05-16T23:07:13.831+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T23:07:13.834+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T23:07:13.849+08:00  WARN 56432 --- [http-nio-8090-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 2627, SQLState: 23000
+2026-05-16T23:07:13.849+08:00 ERROR 56432 --- [http-nio-8090-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : Violation of UNIQUE KEY constraint 'UQ__customer__AB6E616431044126'. Cannot insert duplicate key in object 'dbo.customers'. The duplicate key value is (julie.jill@email.com).
+2026-05-16T23:07:13.868+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Failed to complete request: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Violation of UNIQUE KEY constraint 'UQ__customer__AB6E616431044126'. Cannot insert duplicate key in object 'dbo.customers'. The duplicate key value is (julie.jill@email.com).] [insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)]; SQL [insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)]; constraint [UQ__customer__AB6E616431044126]
+2026-05-16T23:07:13.870+08:00  INFO 56432 --- [http-nio-8090-exec-1] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000009",
+    "fullName": "Julie Fred",
+    "email": "julie.jill@email.com",
+    "telephoneNo": "015-1230000" 
+}; responseCode=200; responseBody=; timeTaken=46
+2026-05-16T23:07:13.870+08:00 ERROR 56432 --- [http-nio-8090-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Violation of UNIQUE KEY constraint 'UQ__customer__AB6E616431044126'. Cannot insert duplicate key in object 'dbo.customers'. The duplicate key value is (julie.jill@email.com).] [insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)]; SQL [insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)]; constraint [UQ__customer__AB6E616431044126]] with root cause
+
+com.microsoft.sqlserver.jdbc.SQLServerException: Violation of UNIQUE KEY constraint 'UQ__customer__AB6E616431044126'. Cannot insert duplicate key in object 'dbo.customers'. The duplicate key value is (julie.jill@email.com).
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:276) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1787) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:688) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:607) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4700) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:321) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:253) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:549) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java) ~[HikariCP-6.3.0.jar:na]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:134) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:55) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:104) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:110) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:644) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:511) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:414) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1429) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:491) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2354) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1978) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:562) ~[spring-orm-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:795) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:758) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:698) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:416) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.7.jar:6.2.7]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728) ~[spring-aop-6.2.7.jar:6.2.7]
+	at org.example.service.CustomerService$$SpringCGLIB$$0.createCustomer(<generated>) ~[classes/:na]
+	at org.example.controller.CustomerController.createCustomer(CustomerController.java:29) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.41.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.41.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.example.config.RequestResponseLogginFilter.doFilterInternal(RequestResponseLogginFilter.java:32) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-05-16T23:07:13.887+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for POST "/error", parameters={}
+2026-05-16T23:07:13.889+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-05-16T23:07:13.894+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:07:13.895+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sat May 16 23:07:13 MYT 2026, status=500, error=Internal Server Error, path=/api/customer (truncated)...]
+2026-05-16T23:07:13.903+08:00 DEBUG 56432 --- [http-nio-8090-exec-1] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 500
+2026-05-16T23:08:13.937+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] o.s.web.servlet.DispatcherServlet        : POST "/api/customers", parameters={}
+2026-05-16T23:08:13.938+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#createCustomer(Customer)
+2026-05-16T23:08:13.939+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] m.m.a.RequestResponseBodyMethodProcessor : Read "application/json;charset=UTF-8" to [org.example.entity.Customer@f0a2827]
+2026-05-16T23:08:13.953+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 where c1_0.customer_id=?
+2026-05-16T23:08:13.960+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] org.hibernate.SQL                        : insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)
+2026-05-16T23:08:13.964+08:00  WARN 56432 --- [http-nio-8090-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 2627, SQLState: 23000
+2026-05-16T23:08:13.964+08:00 ERROR 56432 --- [http-nio-8090-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : Violation of UNIQUE KEY constraint 'UQ__customer__AB6E616431044126'. Cannot insert duplicate key in object 'dbo.customers'. The duplicate key value is (julie.jill@email.com).
+2026-05-16T23:08:13.967+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] o.s.web.servlet.DispatcherServlet        : Failed to complete request: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Violation of UNIQUE KEY constraint 'UQ__customer__AB6E616431044126'. Cannot insert duplicate key in object 'dbo.customers'. The duplicate key value is (julie.jill@email.com).] [insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)]; SQL [insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)]; constraint [UQ__customer__AB6E616431044126]
+2026-05-16T23:08:13.967+08:00  INFO 56432 --- [http-nio-8090-exec-4] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=POST; uri=/api/customers; requestBody={
+    "customerId": "00000009",
+    "fullName": "Julie Fred",
+    "email": "julie.jill@email.com",
+    "telephoneNo": "015-1230000" 
+}; responseCode=200; responseBody=; timeTaken=30
+2026-05-16T23:08:13.968+08:00 ERROR 56432 --- [http-nio-8090-exec-4] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.dao.DataIntegrityViolationException: could not execute statement [Violation of UNIQUE KEY constraint 'UQ__customer__AB6E616431044126'. Cannot insert duplicate key in object 'dbo.customers'. The duplicate key value is (julie.jill@email.com).] [insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)]; SQL [insert into customers (email,full_name,telephone_no,customer_id) values (?,?,?,?)]; constraint [UQ__customer__AB6E616431044126]] with root cause
+
+com.microsoft.sqlserver.jdbc.SQLServerException: Violation of UNIQUE KEY constraint 'UQ__customer__AB6E616431044126'. Cannot insert duplicate key in object 'dbo.customers'. The duplicate key value is (julie.jill@email.com).
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:276) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.getNextResult(SQLServerStatement.java:1787) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.doExecutePreparedStatement(SQLServerPreparedStatement.java:688) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement$PrepStmtExecCmd.doExecute(SQLServerPreparedStatement.java:607) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7745) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4700) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeCommand(SQLServerStatement.java:321) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerStatement.executeStatement(SQLServerStatement.java:253) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.microsoft.sqlserver.jdbc.SQLServerPreparedStatement.executeUpdate(SQLServerPreparedStatement.java:549) ~[mssql-jdbc-12.10.0.jre11.jar:na]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61) ~[HikariCP-6.3.0.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java) ~[HikariCP-6.3.0.jar:na]
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.performNonBatchedMutation(AbstractMutationExecutor.java:134) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorSingleNonBatched.performNonBatchedOperations(MutationExecutorSingleNonBatched.java:55) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.jdbc.mutation.internal.AbstractMutationExecutor.execute(AbstractMutationExecutor.java:55) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.doStaticInserts(InsertCoordinatorStandard.java:194) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.coordinateInsert(InsertCoordinatorStandard.java:132) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.persister.entity.mutation.InsertCoordinatorStandard.insert(InsertCoordinatorStandard.java:104) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.action.internal.EntityInsertAction.execute(EntityInsertAction.java:110) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:644) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.spi.ActionQueue.executeActions(ActionQueue.java:511) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.event.internal.AbstractFlushingEventListener.performExecutions(AbstractFlushingEventListener.java:414) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.event.internal.DefaultFlushEventListener.onFlush(DefaultFlushEventListener.java:41) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.internal.SessionImpl.doFlush(SessionImpl.java:1429) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.internal.SessionImpl.managedFlush(SessionImpl.java:491) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.internal.SessionImpl.flushBeforeTransactionCompletion(SessionImpl.java:2354) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.internal.SessionImpl.beforeTransactionCompletion(SessionImpl.java:1978) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.jdbc.internal.JdbcCoordinatorImpl.beforeTransactionCompletion(JdbcCoordinatorImpl.java:439) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl.beforeCompletionCallback(JdbcResourceLocalTransactionCoordinatorImpl.java:169) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcResourceLocalTransactionCoordinatorImpl$TransactionDriverControlImpl.commit(JdbcResourceLocalTransactionCoordinatorImpl.java:267) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.hibernate.engine.transaction.internal.TransactionImpl.commit(TransactionImpl.java:101) ~[hibernate-core-6.6.15.Final.jar:6.6.15.Final]
+	at org.springframework.orm.jpa.JpaTransactionManager.doCommit(JpaTransactionManager.java:562) ~[spring-orm-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.processCommit(AbstractPlatformTransactionManager.java:795) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.support.AbstractPlatformTransactionManager.commit(AbstractPlatformTransactionManager.java:758) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.commitTransactionAfterReturning(TransactionAspectSupport.java:698) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:416) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.2.7.jar:6.2.7]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.7.jar:6.2.7]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728) ~[spring-aop-6.2.7.jar:6.2.7]
+	at org.example.service.CustomerService$$SpringCGLIB$$0.createCustomer(<generated>) ~[classes/:na]
+	at org.example.controller.CustomerController.createCustomer(CustomerController.java:29) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.41.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.7.jar:6.2.7]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.41.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.example.config.RequestResponseLogginFilter.doFilterInternal(RequestResponseLogginFilter.java:32) ~[classes/:na]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.7.jar:6.2.7]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.41.jar:10.1.41]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-05-16T23:08:13.968+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] o.s.web.servlet.DispatcherServlet        : "ERROR" dispatch for POST "/error", parameters={}
+2026-05-16T23:08:13.970+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-05-16T23:08:13.971+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:08:13.971+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] o.s.w.s.m.m.a.HttpEntityMethodProcessor  : Writing [{timestamp=Sat May 16 23:08:13 MYT 2026, status=500, error=Internal Server Error, path=/api/customer (truncated)...]
+2026-05-16T23:08:13.972+08:00 DEBUG 56432 --- [http-nio-8090-exec-4] o.s.web.servlet.DispatcherServlet        : Exiting from "ERROR" dispatch, status 500
+2026-05-16T23:10:42.184+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=1&size=10", parameters={masked}
+2026-05-16T23:10:42.185+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T23:10:42.205+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T23:10:42.213+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:10:42.213+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 2 of 2 containing org.example.entity.Customer instances]
+2026-05-16T23:10:42.216+08:00 DEBUG 56432 --- [http-nio-8090-exec-6] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:10:42.217+08:00  INFO 56432 --- [http-nio-8090-exec-6] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000011","fullName":"Mira Gonzales","email":"miramira1@email.com","telephoneNo":"013-7862344"},{"customerId":"00000012","fullName":"Danica Broke","email":"danicalms23@email.com","telephoneNo":"018-5934800"}],"pageable":{"pageNumber":1,"pageSize":10,"sort":{"empty":true,"sorted":false,"unsorted":true},"offset":10,"paged":true,"unpaged":false},"last":true,"totalPages":2,"totalElements":12,"size":10,"number":1,"sort":{"empty":true,"sorted":false,"unsorted":true},"first":false,"numberOfElements":2,"empty":false}; timeTaken=33
+2026-05-16T23:10:53.329+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=0&size=10", parameters={masked}
+2026-05-16T23:10:53.329+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T23:10:53.334+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T23:10:53.338+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] org.hibernate.SQL                        : select count_big(c1_0.customer_id) from customers c1_0
+2026-05-16T23:10:53.342+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:10:53.342+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 2 containing org.example.entity.Customer instances]
+2026-05-16T23:10:53.342+08:00 DEBUG 56432 --- [http-nio-8090-exec-8] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:10:53.343+08:00  INFO 56432 --- [http-nio-8090-exec-8] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"},{"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"},{"customerId":"00000004","fullName":"Lisa White","email":"anonymouse_1@email.com","telephoneNo":"018-12347890"},{"customerId":"00000005","fullName":"Walter White","email":"anonymouse_99@email.com","telephoneNo":"012-22344561"},{"customerId":"00000006","fullName":"Jenny Jackson","email":"jennie.12_99@email.com","telephoneNo":"03-48372092"},{"customerId":"00000007","fullName":"Betty White","email":"catsarecute@email.com","telephoneNo":"011-43372092"},{"customerId":"00000008","fullName":"Junior Jackson Sr","email":"hehebillie121@email.com","telephoneNo":"01-4123531"},{"customerId":"00000009","fullName":"Julie Fred","email":"julie.jill@email.com","telephoneNo":"015-1230000"},{"customerId":"00000010","fullName":"Jerome Thompson","email":"dankdan1972@email.com","telephoneNo":"015-4323431"}],"pageable":{"pageNumber":0,"pageSize":10,"sort":{"empty":true,"sorted":false,"unsorted":true},"offset":0,"paged":true,"unpaged":false},"last":false,"totalPages":2,"totalElements":12,"size":10,"number":0,"sort":{"empty":true,"sorted":false,"unsorted":true},"first":true,"numberOfElements":10,"empty":false}; timeTaken=14
+2026-05-16T23:12:00.842+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=0&size=10&sort=fullName,asc", parameters={masked}
+2026-05-16T23:12:00.842+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T23:12:00.887+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by c1_0.full_name offset ? rows fetch first ? rows only
+2026-05-16T23:12:00.894+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] org.hibernate.SQL                        : select count_big(c1_0.customer_id) from customers c1_0
+2026-05-16T23:12:00.899+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:12:00.901+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 2 containing org.example.entity.Customer instances]
+2026-05-16T23:12:00.902+08:00 DEBUG 56432 --- [http-nio-8090-exec-10] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:12:00.902+08:00  INFO 56432 --- [http-nio-8090-exec-10] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000007","fullName":"Betty White","email":"catsarecute@email.com","telephoneNo":"011-43372092"},{"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"},{"customerId":"00000012","fullName":"Danica Broke","email":"danicalms23@email.com","telephoneNo":"018-5934800"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"},{"customerId":"00000006","fullName":"Jenny Jackson","email":"jennie.12_99@email.com","telephoneNo":"03-48372092"},{"customerId":"00000010","fullName":"Jerome Thompson","email":"dankdan1972@email.com","telephoneNo":"015-4323431"},{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000009","fullName":"Julie Fred","email":"julie.jill@email.com","telephoneNo":"015-1230000"},{"customerId":"00000008","fullName":"Junior Jackson Sr","email":"hehebillie121@email.com","telephoneNo":"01-4123531"},{"customerId":"00000004","fullName":"Lisa White","email":"anonymouse_1@email.com","telephoneNo":"018-12347890"}],"pageable":{"pageNumber":0,"pageSize":10,"sort":{"empty":false,"sorted":true,"unsorted":false},"offset":0,"paged":true,"unpaged":false},"last":false,"totalPages":2,"totalElements":12,"size":10,"number":0,"sort":{"empty":false,"sorted":true,"unsorted":false},"first":true,"numberOfElements":10,"empty":false}; timeTaken=61
+2026-05-16T23:12:16.158+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : GET "/api/customers?page=0&size=10", parameters={masked}
+2026-05-16T23:12:16.160+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] s.w.s.m.m.a.RequestMappingHandlerMapping : Mapped to org.example.controller.CustomerController#getAllCustomers(Pageable)
+2026-05-16T23:12:16.180+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : select c1_0.customer_id,c1_0.email,c1_0.full_name,c1_0.telephone_no from customers c1_0 order by (select 0) offset ? rows fetch first ? rows only
+2026-05-16T23:12:16.188+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] org.hibernate.SQL                        : select count_big(c1_0.customer_id) from customers c1_0
+2026-05-16T23:12:16.195+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Using 'application/json', given [*/*] and supported [application/json, application/*+json]
+2026-05-16T23:12:16.196+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] m.m.a.RequestResponseBodyMethodProcessor : Writing [Page 1 of 2 containing org.example.entity.Customer instances]
+2026-05-16T23:12:16.200+08:00 DEBUG 56432 --- [http-nio-8090-exec-2] o.s.web.servlet.DispatcherServlet        : Completed 200 OK
+2026-05-16T23:12:16.200+08:00  INFO 56432 --- [http-nio-8090-exec-2] o.e.config.RequestResponseLogginFilter   : FINISHED PROCESSING: method=GET; uri=/api/customers; requestBody=; responseCode=200; responseBody={"content":[{"customerId":"00000001","fullName":"John Doe","email":"johndoe@email.com","telephoneNo":"011-1111111"},{"customerId":"00000002","fullName":"Jane Doe","email":"janedoe@email.com","telephoneNo":"022-2222222"},{"customerId":"00000003","fullName":"Dan Pearson","email":"dan.pearson@email.com","telephoneNo":"012-34567890"},{"customerId":"00000004","fullName":"Lisa White","email":"anonymouse_1@email.com","telephoneNo":"018-12347890"},{"customerId":"00000005","fullName":"Walter White","email":"anonymouse_99@email.com","telephoneNo":"012-22344561"},{"customerId":"00000006","fullName":"Jenny Jackson","email":"jennie.12_99@email.com","telephoneNo":"03-48372092"},{"customerId":"00000007","fullName":"Betty White","email":"catsarecute@email.com","telephoneNo":"011-43372092"},{"customerId":"00000008","fullName":"Junior Jackson Sr","email":"hehebillie121@email.com","telephoneNo":"01-4123531"},{"customerId":"00000009","fullName":"Julie Fred","email":"julie.jill@email.com","telephoneNo":"015-1230000"},{"customerId":"00000010","fullName":"Jerome Thompson","email":"dankdan1972@email.com","telephoneNo":"015-4323431"}],"pageable":{"pageNumber":0,"pageSize":10,"sort":{"empty":true,"sorted":false,"unsorted":true},"offset":0,"paged":true,"unpaged":false},"last":false,"totalPages":2,"totalElements":12,"size":10,"number":0,"sort":{"empty":true,"sorted":false,"unsorted":true},"first":true,"numberOfElements":10,"empty":false}; timeTaken=42
+2026-05-16T23:12:46.903+08:00  INFO 56432 --- [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-16T23:12:46.950+08:00  INFO 56432 --- [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2026-05-16T23:12:46.951+08:00  INFO 56432 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-16T23:12:46.951+08:00  INFO 56432 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-16T23:12:46.955+08:00  INFO 56432 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
