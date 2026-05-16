@@ -1,0 +1,468 @@
+{
+  "info": {
+    "_postman_id": "1fc4078e-88dd-45a7-946e-1876c849b431",
+    "name": "Customer_Onboarding",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Customers (Pagination)",
+      "id": "8a480fc1-eaa1-4d5f-b558-f02938e953bb",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8090/api/customers?page=0&size=10",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "api",
+            "customers"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "0",
+              "uuid": "252bb246-07f7-4120-8d9a-30244ab6571c"
+            },
+            {
+              "key": "size",
+              "value": "10",
+              "uuid": "c60d705a-6a64-44d0-a6b1-bcd710b65f66"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "9ef7d4ad-701a-4250-9d0c-9bd0ff5831ae",
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8090/api/customers?page=1&size=10",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "customers"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1"
+                },
+                {
+                  "key": "size",
+                  "value": "10"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "1433"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 16 May 2026 15:28:38 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "responseTime": "2026-05-16T15:28:55.662Z",
+          "body": "{\n    \"content\": [\n        {\n            \"customerId\": \"00000001\",\n            \"fullName\": \"John Doe\",\n            \"email\": \"johndoe@email.com\",\n            \"telephoneNo\": \"011-1111111\"\n        },\n        {\n            \"customerId\": \"00000002\",\n            \"fullName\": \"Jane Doe\",\n            \"email\": \"janedoe@email.com\",\n            \"telephoneNo\": \"022-2222222\"\n        },\n        {\n            \"customerId\": \"00000003\",\n            \"fullName\": \"Dan Pearson\",\n            \"email\": \"dan.pearson@email.com\",\n            \"telephoneNo\": \"012-34567890\"\n        },\n        {\n            \"customerId\": \"00000004\",\n            \"fullName\": \"Lisa White\",\n            \"email\": \"anonymouse_1@email.com\",\n            \"telephoneNo\": \"018-12347890\"\n        },\n        {\n            \"customerId\": \"00000005\",\n            \"fullName\": \"Walter White\",\n            \"email\": \"anonymouse_99@email.com\",\n            \"telephoneNo\": \"012-22344561\"\n        },\n        {\n            \"customerId\": \"00000006\",\n            \"fullName\": \"Jenny Jackson\",\n            \"email\": \"jennie.12_99@email.com\",\n            \"telephoneNo\": \"03-48372092\"\n        },\n        {\n            \"customerId\": \"00000007\",\n            \"fullName\": \"Betty White\",\n            \"email\": \"catsarecute@email.com\",\n            \"telephoneNo\": \"011-43372092\"\n        },\n        {\n            \"customerId\": \"00000008\",\n            \"fullName\": \"Junior Jackson Sr\",\n            \"email\": \"hehebillie121@email.com\",\n            \"telephoneNo\": \"01-4123531\"\n        },\n        {\n            \"customerId\": \"00000009\",\n            \"fullName\": \"Julie Fred\",\n            \"email\": \"julie.jill@email.com\",\n            \"telephoneNo\": \"015-1230000\"\n        },\n        {\n            \"customerId\": \"00000010\",\n            \"fullName\": \"Jerome Thompson\",\n            \"email\": \"dankdan1972@email.com\",\n            \"telephoneNo\": \"015-4323431\"\n        }\n    ],\n    \"pageable\": {\n        \"pageNumber\": 0,\n        \"pageSize\": 10,\n        \"sort\": {\n            \"empty\": true,\n            \"sorted\": false,\n            \"unsorted\": true\n        },\n        \"offset\": 0,\n        \"paged\": true,\n        \"unpaged\": false\n    },\n    \"last\": false,\n    \"totalPages\": 2,\n    \"totalElements\": 12,\n    \"first\": true,\n    \"size\": 10,\n    \"number\": 0,\n    \"sort\": {\n        \"empty\": true,\n        \"sorted\": false,\n        \"unsorted\": true\n    },\n    \"numberOfElements\": 10,\n    \"empty\": false\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Customers (Pagination-2)",
+      "id": "3fbe6e37-7df2-4a06-9f35-c44e97a89f1a",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8090/api/customers?page=1&size=10&sort=fullName,asc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "api",
+            "customers"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1",
+              "uuid": "130f5899-f30c-4d76-887e-9e2fb8818947"
+            },
+            {
+              "key": "size",
+              "value": "10",
+              "uuid": "a20016b0-cdaa-40d4-940b-434020fd3443"
+            },
+            {
+              "key": "sort",
+              "value": "fullName,asc",
+              "uuid": "dc12e733-c5f4-4160-b940-7a59c7fe2988"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "d52ce5be-8583-422b-8eb4-8c04ac2e111c",
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8090/api/customers?page=1&size=10&sort=fullName,asc",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "customers"
+              ],
+              "query": [
+                {
+                  "key": "page",
+                  "value": "1",
+                  "uuid": "130f5899-f30c-4d76-887e-9e2fb8818947"
+                },
+                {
+                  "key": "size",
+                  "value": "10",
+                  "uuid": "a20016b0-cdaa-40d4-940b-434020fd3443"
+                },
+                {
+                  "key": "sort",
+                  "value": "fullName,asc",
+                  "uuid": "dc12e733-c5f4-4160-b940-7a59c7fe2988"
+                }
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "546"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 16 May 2026 15:29:46 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "responseTime": "2026-05-16T15:29:51.890Z",
+          "body": "{\n    \"content\": [\n        {\n            \"customerId\": \"00000011\",\n            \"fullName\": \"Mira Gonzales\",\n            \"email\": \"miramira1@email.com\",\n            \"telephoneNo\": \"013-7862344\"\n        },\n        {\n            \"customerId\": \"00000005\",\n            \"fullName\": \"Walter White\",\n            \"email\": \"anonymouse_99@email.com\",\n            \"telephoneNo\": \"012-22344561\"\n        }\n    ],\n    \"pageable\": {\n        \"pageNumber\": 1,\n        \"pageSize\": 10,\n        \"sort\": {\n            \"empty\": false,\n            \"sorted\": true,\n            \"unsorted\": false\n        },\n        \"offset\": 10,\n        \"paged\": true,\n        \"unpaged\": false\n    },\n    \"last\": true,\n    \"totalPages\": 2,\n    \"totalElements\": 12,\n    \"first\": false,\n    \"size\": 10,\n    \"number\": 1,\n    \"sort\": {\n        \"empty\": false,\n        \"sorted\": true,\n        \"unsorted\": false\n    },\n    \"numberOfElements\": 2,\n    \"empty\": false\n}"
+        }
+      ]
+    },
+    {
+      "name": "Customer Registration",
+      "id": "5dc5ba88-1350-4e10-90d7-f8eee5241fe0",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"customerId\": \"00000013\",\r\n    \"fullName\": \"Lyla Heart\",\r\n    \"email\": \"lylaheart33@email.com\",\r\n    \"telephoneNo\": \"013-3333333\" \r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8090/api/customers",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "api",
+            "customers"
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "96a01ca9-68a5-459d-9da0-53baebe115df",
+          "name": "Response",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"customerId\": \"00000013\",\r\n    \"fullName\": \"Lyla Heart\",\r\n    \"email\": \"lylaheart33@email.com\",\r\n    \"telephoneNo\": \"013-3333333\" \r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8090/api/customers",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "customers"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "109"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 16 May 2026 15:30:48 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "responseTime": "2026-05-16T15:30:51.111Z",
+          "body": "{\n    \"customerId\": \"00000013\",\n    \"fullName\": \"Lyla Heart\",\n    \"email\": \"lylaheart33@email.com\",\n    \"telephoneNo\": \"013-3333333\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Customer By ID",
+      "id": "91794334-0bb7-4f49-b172-67fd957ca5f5",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8090/api/customers/00000004",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "api",
+            "customers",
+            "00000004"
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "64fbe377-3306-4a12-b947-da8aa13f21ef",
+          "name": "Response",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:8090/api/customers/00000004",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "api",
+                "customers",
+                "00000004"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "111"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 16 May 2026 15:31:31 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "responseTime": "2026-05-16T15:31:36.511Z",
+          "body": "{\n    \"customerId\": \"00000004\",\n    \"fullName\": \"Lisa White\",\n    \"email\": \"anonymouse_1@email.com\",\n    \"telephoneNo\": \"018-12347890\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get OAuth Token - External API",
+      "id": "e301a433-4aa5-49ec-976e-b5771dc4ed6c",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"client_id\": \"1234\",\r\n    \"client_secret\": \"19c8ad7914f8cd98e10d1cad8e0bb31a\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8090/external/accessToken",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8090",
+          "path": [
+            "external",
+            "accessToken"
+          ]
+        }
+      },
+      "response": [
+        {
+          "id": "23f285c3-cfe0-44f8-be67-53e61d45fb2e",
+          "name": "Response",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"client_id\": \"1234\",\r\n    \"client_secret\": \"19c8ad7914f8cd98e10d1cad8e0bb31a\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:8090/external/accessToken",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "8090",
+              "path": [
+                "external",
+                "accessToken"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "key": "Content-Length",
+              "value": "170"
+            },
+            {
+              "key": "Date",
+              "value": "Sat, 16 May 2026 15:31:59 GMT"
+            },
+            {
+              "key": "Keep-Alive",
+              "value": "timeout=60"
+            },
+            {
+              "key": "Connection",
+              "value": "keep-alive"
+            }
+          ],
+          "cookie": [],
+          "responseTime": "2026-05-16T15:32:03.412Z",
+          "body": "{\n    \"access_token\": \"df4fff03-0d1f-415f-9f9e-ac945b47dbc6_0560c6b3-7dd0-4b90-a2fc-69322417ad99_8607266b-ff8d-4d7d-b381-17c2cb29495a\",\n    \"expires_in\": 36000,\n    \"token_type\": \"Bearer\"\n}"
+        }
+      ]
+    }
+  ]
+}
